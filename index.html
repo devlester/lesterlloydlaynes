@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lester Laynes — Virtual Assistant</title>
+<meta name="description" content="Lester Laynes, General & Data/Excel Virtual Assistant based in Dubai. Inbox, admin, data entry and spreadsheets so you can focus on your business.">
+<link rel="canonical" href="https://lesterlloydlaynes.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lesterlloydlaynes.vercel.app/">
+<meta property="og:title" content="Lester Laynes — Virtual Assistant">
+<meta property="og:description" content="General & Data/Excel Virtual Assistant. Inbox, admin, data entry and spreadsheets so you can focus on your business.">
+<meta property="og:image" content="https://lesterlloydlaynes.vercel.app/assets/lester.webp">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell" id="shell">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn" id="sideToggle" aria-label="Close sidebar" aria-controls="side" aria-expanded="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M9 4v16"></path></svg>
+      </button>
+      <a class="logo" href="#work" aria-label="Lester Laynes, home"><span>l<b>.</b></span></a>
+    </div>
+    <div class="topbar-right">
+      <span class="clock">Dubai, <span id="clock"></span></span>
+      <button class="pill-btn" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
+        Cart <span class="count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="body">
+
+    <aside class="side" id="side">
+      <img class="avatar" src="assets/lester.webp" alt="Lester Laynes" width="96" height="96">
+      <h1>Lester Laynes</h1>
+      <p class="role">General &amp; Data/Excel Virtual Assistant</p>
+      <p class="pitch">I handle inboxes, admin, data entry and spreadsheets so you can focus on your business.</p>
+      <div class="side-block">
+        <div class="eyebrow">SECTIONS</div>
+        <nav aria-label="Sections">
+          <button class="navbtn" data-go="work"><span class="num">01</span><span class="navlabel">Work</span><span class="arrow" aria-hidden="true">→</span></button>
+          <button class="navbtn" data-go="services"><span class="num">02</span><span class="navlabel">Services</span><span class="arrow" aria-hidden="true">→</span></button>
+          <button class="navbtn" data-go="about"><span class="num">03</span><span class="navlabel">About</span><span class="arrow" aria-hidden="true">→</span></button>
+          <button class="navbtn" data-go="tools"><span class="num">04</span><span class="navlabel">Tools</span><span class="arrow" aria-hidden="true">→</span></button>
+          <button class="navbtn" data-go="resources"><span class="num">05</span><span class="navlabel">Resources</span><span class="arrow" aria-hidden="true">→</span></button>
+          <button class="navbtn" data-go="testimonials"><span class="num">06</span><span class="navlabel">Testimonials</span><span class="arrow" aria-hidden="true">→</span></button>
+          <button class="navbtn" data-go="contact"><span class="num">07</span><span class="navlabel">Contact</span><span class="arrow" aria-hidden="true">→</span></button>
+        </nav>
+      </div>
+      <div class="status"><span class="dot"></span>Available for clients worldwide · <em>Dubai</em></div>
+    </aside>
+
+    <main class="content" id="content">
+
+      <!-- 01 WORK -->
+      <section data-section="work" aria-label="Sample work">
+        <div class="eyebrow">01 — SAMPLE WORK</div>
+        <div class="feature">
+          <div class="feature-head">
+            <div>
+              <div class="mono" style="font-size:13px;color:#0f766e">Featured · Excel · Google Sheets</div>
+              <h2>From a messy export to a clean list</h2>
+              <div class="desc">Extra spaces, mixed capitals, six phone formats, city codes, totals saved as text, and repeat customers, all cleaned with live formulas.</div>
+            </div>
+            <div class="toggle" role="group" aria-label="Before or after">
+              <button type="button" data-ba="before" aria-pressed="true">Before</button>
+              <button type="button" data-ba="after" aria-pressed="false">After</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Customer name</th><th>Email</th><th>Phone</th><th>City</th><th id="totalHead">Order total</th></tr></thead>
+              <tbody id="baRows"></tbody>
+            </table>
+          </div>
+          <div class="feature-foot">
+            <span id="baNote">Dots (·) show hidden extra spaces. Showing 6 of 12 rows.</span>
+            <span class="mono">12 rows → 10 clean customers</span>
+          </div>
+          <div class="chips">
+            <span class="lbl">Formulas:</span>
+            <span class="chip">TRIM</span><span class="chip">PROPER</span><span class="chip">LOWER</span><span class="chip">SUBSTITUTE</span><span class="chip">INDEX/MATCH</span><span class="chip">COUNTIF</span>
+            <a href="https://lester-personal-portfolio.vercel.app/samples/data-cleanup">See full sample ↗</a>
+          </div>
+          <p class="fine">Sample with fictional names and numbers.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card"><div class="tag">Excel · Google Sheets</div><div class="title">Data cleanup</div><div class="desc">A messy export turned into a clean customer list.</div><a class="more" href="https://lester-personal-portfolio.vercel.app/samples/data-cleanup">View sample ↗</a></div>
+          <div class="card"><div class="tag">Google Sheets · Free</div><div class="title">Task tracker</div><div class="desc">Dropdowns, due-date flags and a summary tab.</div><a class="more" href="https://lester-personal-portfolio.vercel.app/samples/task-tracker">Get it free ↓</a></div>
+          <div class="card"><div class="tag">SOP</div><div class="title">Shopify product listing SOP</div><div class="desc">A 12-step guide for listing products on Shopify.</div><a class="more" href="https://lester-personal-portfolio.vercel.app/samples/shopify-listing-sop">View sample ↗</a></div>
+        </div>
+
+        <div class="eyebrow spaced">OPERATIONS PROJECTS</div>
+        <div class="grid">
+          <div class="card"><div class="tag">VB.NET · CSV</div><div class="title">Handheld picklist scanning</div><div class="desc">Scanning picklists on handheld devices with CSV export.</div></div>
+          <div class="card"><div class="tag">Excel · VBA</div><div class="title">Product catalog automation</div><div class="desc">A product catalog with Excel and VBA automation.</div></div>
+          <div class="card"><div class="tag">PHP · PostgreSQL · Access</div><div class="title">Inventory system</div><div class="desc">Tracks stock and where it sits in the warehouse.</div></div>
+        </div>
+        <p class="note">Visuals of operations projects are illustrative recreations.</p>
+      </section>
+
+      <!-- 02 SERVICES -->
+      <section data-section="services" aria-label="Services" hidden>
+        <div class="eyebrow">02 — SERVICES</div>
+        <h2 class="h2">What I can take off your plate</h2>
+        <div class="grid">
+          <div class="card"><div class="tag">01</div><div class="title">Inbox &amp; calendar</div><div class="desc">Keeping your inbox clean and your schedule organized.</div></div>
+          <div class="card"><div class="tag">02</div><div class="title">Admin &amp; documents</div><div class="desc">Everyday admin tasks and document handling.</div></div>
+          <div class="card"><div class="tag">03</div><div class="title">Data entry &amp; cleanup</div><div class="desc">Including CSV imports and removing duplicates.</div></div>
+          <div class="card"><div class="tag">04</div><div class="title">Excel &amp; Google Sheets</div><div class="desc">Trackers, reports, formulas and VBA.</div></div>
+          <div class="card"><div class="tag">05</div><div class="title">E-commerce support</div><div class="desc">Shopify and Noon store support.</div></div>
+          <div class="card"><div class="tag">06</div><div class="title">Research &amp; SOPs</div><div class="desc">Research and step-by-step process guides.</div></div>
+        </div>
+      </section>
+
+      <!-- 03 ABOUT -->
+      <section data-section="about" aria-label="About" hidden>
+        <div class="eyebrow">03 — ABOUT</div>
+        <h2 class="h2">Hi, I'm Lester.</h2>
+        <p class="lead">I handle inboxes, admin, data entry and spreadsheets so you can focus on your business. I have 7+ years in admin, retail and operations, and I work detail-first.</p>
+        <p class="lead">I'm an IT graduate with experience in retail, receiving, warehouse coordination and admin support.</p>
+        <div class="eyebrow spaced-sm">EXPERIENCE</div>
+        <div class="exp"><span class="when">2024 – Present</span><div class="what"><div class="job">Administrative / Operations Support</div><div class="org">Money Kicks General Trading LLC · Dubai, UAE</div></div></div>
+        <div class="exp"><span class="when">Jul 2019 – Jun 2024</span><div class="what"><div class="job">Receiving Supervisor</div><div class="org">Libertad Consumers Corporation · Philippines</div></div></div>
+        <div class="eyebrow spaced-sm">HOW I WORK</div>
+        <div class="grid sm">
+          <div class="card"><div class="tag">Step 1</div><div class="title">Quick call</div><div class="desc">We talk about what you need.</div></div>
+          <div class="card"><div class="tag">Step 2</div><div class="title">Small trial task</div><div class="desc">A short task so you can see my work.</div></div>
+          <div class="card"><div class="tag">Step 3</div><div class="title">Ongoing support</div><div class="desc">Regular updates and documented processes.</div></div>
+        </div>
+      </section>
+
+      <!-- 04 TOOLS -->
+      <section data-section="tools" aria-label="Tools" hidden>
+        <div class="eyebrow">04 — TOOLS</div>
+        <h2 class="h2">Tools I use</h2>
+        <div class="tools">
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 10h18M3 15h18M9 4v16"></path></svg></span>Excel</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7z"></path></svg></span>Google Workspace</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span>Microsoft 365</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg></span>Shopify</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8l9 9z"></path><circle cx="7.5" cy="7.5" r="1.5"></circle></svg></span>Noon Seller</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"></path><circle cx="7.5" cy="11" r="1"></circle><circle cx="10.5" cy="7.5" r="1"></circle><circle cx="15" cy="8" r="1"></circle></svg></span>Canva</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"></path></svg></span>ChatGPT</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3"></path></svg></span>Zoom &amp; Teams</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg></span>WhatsApp Business</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"></circle><circle cx="6" cy="19" r="2"></circle><circle cx="18" cy="8" r="2"></circle><path d="M6 7v10"></path><path d="M18 10a6 6 0 0 1-6 6H6"></path></svg></span>GitHub</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"></path><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path></svg></span>Supabase</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"></rect><rect x="3" y="13" width="18" height="7" rx="2"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg></span>Render</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M12 7v6M9 10h6"></path></svg></span>Claude</span>
+        </div>
+        <div class="eyebrow spaced-sm">CURRENTLY LEARNING</div>
+        <div class="tools">
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"></rect><path d="M8 6h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4"></path></svg></span>QuickBooks</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h10l3 3v15H6z"></path><path d="M9 9h7M9 13h7M9 17h4"></path></svg></span>Notion</span>
+          <span class="tool"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><rect x="6.5" y="6.5" width="4" height="10" rx="1"></rect><rect x="13.5" y="6.5" width="4" height="6" rx="1"></rect></svg></span>Trello</span>
+        </div>
+      </section>
+
+      <!-- 05 RESOURCES -->
+      <section data-section="resources" aria-label="Resources" hidden>
+        <div class="eyebrow">05 — RESOURCES</div>
+        <div class="res-grid">
+          <div class="card" style="background:none;border:0;padding:0">
+            <div class="cover" style="background:#134e4a">
+              <div class="big" style="color:#f0fdfa">TASK<br>TRACKER</div>
+              <div class="mock" aria-hidden="true">
+                <div class="bars"><div style="background:#99f6e4"></div><div style="background:#fde68a"></div><div style="background:#fecaca"></div></div>
+                <div class="line"></div><div class="line" style="width:70%"></div>
+              </div>
+            </div>
+            <div class="res-tag">Google Sheets</div>
+            <div class="res-title">Task Tracker</div>
+            <a class="res-btn" href="https://lester-personal-portfolio.vercel.app/samples/task-tracker">Get it free ↓</a>
+          </div>
+          <div class="card" style="background:none;border:0;padding:0">
+            <div class="cover" style="background:#1e293b">
+              <div class="big" style="color:#f8fafc">TO-DO<br>DASHBOARD</div>
+              <div class="mock" aria-hidden="true">
+                <div class="bars"><div style="background:#fed7aa"></div><div style="background:#c7d2fe"></div><div style="background:#bbf7d0"></div></div>
+                <div class="line"></div><div class="line" style="width:70%"></div>
+              </div>
+            </div>
+            <div class="res-tag">Template · Coming soon</div>
+            <div class="res-title">To-Do List Dashboard</div>
+            <span class="res-btn muted">[YOUR PRICE]</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 TESTIMONIALS -->
+      <section data-section="testimonials" aria-label="Testimonials" hidden>
+        <div class="eyebrow">06 — TESTIMONIALS</div>
+        <h2 class="h2" style="margin-bottom:12px">What people say</h2>
+        <div class="empty">
+          <strong>No testimonials yet.</strong>
+          <span>Worked with me before? I'd love to hear how it went. Leave a few words below.</span>
+        </div>
+        <div class="eyebrow">LEAVE A TESTIMONIAL</div>
+        <div class="thanks" id="tThanks" role="status" hidden>Thank you! Your email app should open with your testimonial. Just press send.</div>
+        <form class="tform" id="tForm">
+          <label>Your name<input type="text" id="tName" autocomplete="name"></label>
+          <label>Role &amp; company<input type="text" id="tRole" placeholder="e.g. Store Owner, ABC Trading"></label>
+          <label>Your testimonial<textarea id="tMsg" rows="5"></textarea></label>
+          <a class="btn-primary" id="tSend" href="mailto:lesterlh.laynes@gmail.com">Submit testimonial</a>
+        </form>
+        <p class="note" style="margin-top:14px;max-width:560px">Testimonials are reviewed before they appear on this page.</p>
+      </section>
+
+      <!-- 07 CONTACT -->
+      <section data-section="contact" aria-label="Contact" hidden>
+        <div class="eyebrow">07 — CONTACT</div>
+        <h2 class="h2">Let's work together.</h2>
+        <p class="lead">Start with a quick call and a small trial task.</p>
+        <div class="contacts">
+          <a class="contact" href="mailto:lesterlh.laynes@gmail.com"><span class="k">Email</span><span class="v">lesterlh.laynes@gmail.com</span></a>
+          <a class="contact" href="https://www.linkedin.com/in/lesterlloydlaynes/" rel="noopener"><span class="k">LinkedIn</span><span class="v">lesterlloydlaynes ↗</span></a>
+          <a class="contact" href="https://github.com/devlester" rel="noopener"><span class="k">GitHub</span><span class="v">devlester ↗</span></a>
+          <div class="contact"><span class="k">Resume</span><span class="v"><a href="https://lester-personal-portfolio.vercel.app/Lester_Laynes_Resume.pdf">PDF ↓</a> · <a href="https://lester-personal-portfolio.vercel.app/Lester_Laynes_Resume.docx">Word ↓</a></span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="fab">
+    <a class="fab-mail" href="mailto:lesterlh.laynes@gmail.com" aria-label="Email me">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>
+    </a>
+    <a class="fab-cv" href="https://lester-personal-portfolio.vercel.app/Lester_Laynes_Resume.pdf">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8z"></path><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"></path><path d="M9 3v2M13 3v2"></path></svg>
+      Download CV
+    </a>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
